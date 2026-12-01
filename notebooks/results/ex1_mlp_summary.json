@@ -1,0 +1,12 @@
+{
+  "model": "MLP",
+  "params": 402250,
+  "train_loss": 1.37463477651808,
+  "train_acc": 51.18,
+  "val_loss": 1.4534543167114258,
+  "val_acc": 48.1,
+  "test_loss": 1.4478285068511962,
+  "test_acc": 48.61,
+  "train_time_s": 18.31661033630371,
+  "epochs": 10
+}

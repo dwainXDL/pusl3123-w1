@@ -1,0 +1,28 @@
+# Python environment (each person creates their own: pip install -r notebooks/requirements.txt)
+.venv/
+venv/
+
+# CIFAR-10 download (~340 MB) – torchvision re-downloads it on first run
+data/
+notebooks/data/
+
+# Jupyter / Python clutter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Submission builds (made at the end, not tracked)
+*.zip
+
+# Not for the marker / team-only planning and AI notes
+PROJECT.md
+AGENTS.md
+CLAUDE.md
+ai-references/
+docs/
