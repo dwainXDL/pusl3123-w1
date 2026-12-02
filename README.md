@@ -29,6 +29,17 @@ One notebook per exercise, all in the `notebooks/` folder:
 
 Outputs: tables in `notebooks/results/`, graphs in `notebooks/figures/`.
 
+### Approximate run times (Restart & Run All, NVIDIA RTX 3070 Ti Laptop GPU)
+
+| Notebook | Training runs | Time |
+|---|---|---|
+| `Ex1_MLP.ipynb` | 1 MLP | about 40 s |
+| `Ex2_CNN.ipynb` | 1 CNN | TODO: fill in from final run |
+| `Ex3_Regularisation.ipynb` | 4 CNNs | TODO: fill in from final run |
+| `Ex4_WidthDepth.ipynb` | 6 CNNs | TODO: fill in from final run |
+
+Add a few minutes for the first CIFAR-10 download. On CPU only, expect it to be much slower.
+
 ## Settings shared by all notebooks
 
 Seed 42; 45,000 train / 5,000 validation split of the official training set; official 10,000-image test set used only for the final evaluation; batch size 128; 20 epochs; Adam, learning rate 0.001; cross-entropy loss.
