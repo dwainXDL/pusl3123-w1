@@ -1,12 +1,12 @@
 {
   "model": "MLP",
   "params": 402250,
-  "train_loss": 1.3746347838083903,
-  "train_acc": 51.18,
-  "val_loss": 1.4534543167114258,
-  "val_acc": 48.1,
-  "test_loss": 1.4478285068511962,
-  "test_acc": 48.61,
-  "train_time_s": 19.85127305984497,
-  "epochs": 10
+  "train_loss": 1.2548952514224583,
+  "train_acc": 55.36666666666667,
+  "val_loss": 1.4048168758392334,
+  "val_acc": 50.28,
+  "test_loss": 1.4006989574432374,
+  "test_acc": 50.22,
+  "train_time_s": 39.19183039665222,
+  "epochs": 20
 }
