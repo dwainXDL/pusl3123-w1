@@ -1,5 +1,6 @@
-torch>=2.0
-torchvision>=0.15
-matplotlib
-pandas
-jupyter
+# Minimum versions; tested with the versions in the comments (see README.md)
+torch>=2.0            # tested 2.15.0 (CUDA 13.2)
+torchvision>=0.15     # tested 0.29.2
+matplotlib            # tested 3.11.2
+pandas                # tested 3.1.1
+jupyter               # tested JupyterLab 4.6.6
