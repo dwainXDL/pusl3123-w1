@@ -38,7 +38,7 @@ Time spent in the training loops (as recorded in each notebook); running the who
 | `Ex1_MLP.ipynb` | 1 MLP | about 40 s (37–41 s between runs) |
 | `Ex2_CNN.ipynb` | 1 CNN | about 50 s (47–49 s between runs) |
 | `Ex3_Regularisation.ipynb` | 4 CNNs | about 4–5 min (47–82 s per model, across two runs) |
-| `Ex4_WidthDepth.ipynb` | 6 CNNs | about 5 min (42–61 s per model, across two runs) |
+| `Ex4_WidthDepth.ipynb` | 6 CNNs | about 5 min (42–61 s per model, across three runs) |
 
 Add a few minutes for the first CIFAR-10 download. On CPU only, expect it to be much slower.
 
